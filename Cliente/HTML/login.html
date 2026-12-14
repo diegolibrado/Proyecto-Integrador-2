@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/login.css">
+    <link rel="shortcut icon" href="../img/Logotipo.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Playpen+Sans:wght@100..800&family=Rye&family=Share+Tech&display=swap" rel="stylesheet">
+    <title>Red Dead Rol</title>
+</head>
+<body>
+    <main class="contenedor">
+        <!-- MITAD IZQUIERDA: Imagen -->
+        <section class="panel-imagen">
+            <img src="../img/Login-Desktop.jpeg" alt="Portada">
+        </section>
+
+        <!-- MITAD DERECHA: Formulario -->
+        <section class="panel-formulario">
+            <div class="caja-login">
+                <!-- Circulo del logo -->
+                <div class="logo">
+                    <img src="../img/Logotipo.png" alt="Logotipo">
+                </div>
+
+                <h1>Inicia Sesión</h1>
+                <p class="bienvenida">Accede a tu ficha de forajido o panel de Sheriff</p>
+
+                <form id="formulario-login">
+                    <div class="campo">
+                        <label for="usuario">Email o usuario</label>
+                        <input type="text" id="usuario" name="usuario" placeholder="Ej: Arthur Morgan">
+                    </div>
+
+                    <div class="campo">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" name="password" placeholder="Ej: ••••••••">
+                    </div>
+
+                    <p class="mensaje"></p>
+
+                    <button type="submit">Entrar</button>
+                </form>
+
+                <div class="registro">
+                    <p>¿No tienes cuenta? <a href="registro.html">Registrate</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../JAVASCRIPT/login.js"></script>
+</body>
+</html>
