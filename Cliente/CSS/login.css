@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #2E1D13;
+    color: #1a1a1a;
+}
+
+/* Contenedor principal dividido en dos mitades */
+.contenedor {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden; /*Bloquea la barra horizontal*/
+}
+
+/* ==========================================
+        MITAD IZQUIERDA: IMAGEN 
+========================================== */
+.panel-imagen {
+    position: relative;
+    width: 50%;
+    height: 100%;
+    background-color: #1a0c08;
+}
+
+.panel-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;                          /* Rellena la mitad sin deformar */
+    object-position: top center;                /* Mantiene a las 4 personas centradas */
+    display: block;                             /* Quita el margen inferior de las imagenes */
+}
+
+.panel-imagen::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;                           /* Ancho de la zona difuminada */
+    height: 100%;
+    background: linear-gradient(to right, transparent, #2E1D13);
+    pointer-events: none;
+}
+
+/* ==========================================
+        MITAD DERECHA: FORMUALARIO 
+========================================== */
+.panel-formulario {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.caja-login {
+    width: 100%;
+    max-width: 360px;
+}
+
+/* Circulo del logo */
+.logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 16px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.caja-login h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-family: 'cinzel';
+    color: antiquewhite;
+}
+
+.bienvenida {
+    font-size: 16px;
+    font-weight: 300;
+    color: #b8ada3;
+    margin-bottom: 25px;
+}
+
+/* Mensaje de error o exito que controla JS */
+.mensaje {
+    font-size: 14px;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.mensaje:empty {
+    display: none;
+}
+
+.mensaje.error {
+    color: #ffb3b3;    
+    background-color: #a61c1c40;
+    border: 1px solid #d9534f;
+}
+
+.mensaje.exito {
+    color: #a8e6af;
+    background-color: #2e7d3238;
+    border: 1px solid #5cb85c;
+}
+
+/* Cada pareja de label + input */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    font-size: 14px;
+    color: antiquewhite;
+    margin-bottom: 6px;
+}
+
+.campo input {
+    padding: 10px 12px;
+    border: 1px solid #c2bbb3;
+    background-color: #2a221e;
+    color: #c2bbb3;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #C9A24A;
+}
+
+/* Boton Entrar */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #a61c1c;
+    color: antiquewhite;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: 'cinzel';
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #c42323;
+}
+
+/* Enlace de registro */
+.registro {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 14px;
+    color: #b8ada3;
+}
+
+.registro a {
+    color: #C9A24A;
+    font-weight: bold;
+}
+
+/* ==========================================
+        RESPONSIVE: MOVIL 
+========================================== */
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        overflow: auto;                         /* En movil si se permite scroll */
+    }
+
+    .panel-imagen {
+        width: 100%;
+        height: 280px;
+    }
+
+    .panel-imagen img {
+        object-position: center 25%;            /* Prioriza que se vean las caras de las personas */
+    }
+
+    .panel-imagen::after {
+        top: auto;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        background: linear-gradient(to bottom, transparent, #2E1D13);
+    }
+
+    .panel-formulario {
+        width: 100%;
+        height: auto;
+        padding: 32px 20px;
+    }
+}
