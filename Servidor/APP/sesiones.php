@@ -2,9 +2,9 @@
 require_once __DIR__ . "/respuestas.php";
 
 /**
- * Arranca la sesion de PHP con opciones seguras en caso de que no este ya iniciada
- * @return void
- */
+* Arranca la sesion de PHP con opciones seguras en caso de que no este ya iniciada
+* @return void
+*/
 function iniciarSesion() {
     if (session_status() === PHP_SESSION_NONE) {
         session_set_cookie_params([ // PHPSESSID
@@ -18,10 +18,10 @@ function iniciarSesion() {
 }
 
 /**
- * Guarda los datos publicos del usuario en sesion, nunca la contraseña
- * @param mixed $usuario
- * @return void
- */
+* Guarda los datos publicos del usuario en sesion, nunca la contraseña
+* @param mixed $usuario
+* @return void
+*/
 function guardarUsuarioEnSesion($usuario) {
     iniciarSesion();
     session_regenerate_id(true);    // Evita la reutilizacion de ID de sesion antiguos para que no tengan la misma id dos sesiones diferentes
@@ -29,8 +29,8 @@ function guardarUsuarioEnSesion($usuario) {
 }
 
 /**
- * Devuelve los datos del usuario autenticado en esta sesion o null si no existe la sesion
- */
+* Devuelve los datos del usuario autenticado en esta sesion o null si no existe la sesion
+*/
 function obtenerUsuarioSesion() {
     iniciarSesion();
     // El nombre de usuario o null (depende si existe o no)
@@ -38,9 +38,9 @@ function obtenerUsuarioSesion() {
 }
 
 /**
- * Protege endpoints privados: envia 401 y corta si no hay una sesion activa
- * @return 
- */
+* Protege endpoints privados: envia 401 y corta si no hay una sesion activa
+* @return 
+*/
 function exigirSesion() {
     $usuario = obtenerUsuarioSesion();
 
@@ -55,27 +55,9 @@ function exigirSesion() {
 }
 
 /**
- * Protege endpoints segun el rol
- * @param mixed $rolRequerido
- * @return 
- */
-function exigirRol($rolRequerido) {
-    $usuario = exigirSesion();
-
-    if (!isset($usuario["rol"]) || strtolower($usuario["rol"]) !== strtolower($rolRequerido)) {
-        enviarJson([
-            "ok" => false,
-            "mensaje" => "No tienes permisos para realizar esta acción"
-        ], 403);
-    }
-
-    return $usuario;
-}
-
-/**
- * Destruye completamente la sesion y borra la cookie deel navegador
- * @return
- */
+* Destruye completamente la sesion y borra la cookie deel navegador
+* @return
+*/
 function cerrarSesion() {
     iniciarSesion();
     $_SESSION = [];

@@ -1,14 +1,13 @@
 <?php
-// DE MOMENTO LAS CONSULTAS SON ESTANDAR, CUANDO TENGAMOS LA BBDD TERMINADA CAMBIAMOS LOS SELECTS
-require_once __DIR__ . "../../APP/respuestas.php";
-require_once __DIR__ . "../../APP/sesiones.php";
-require_once __DIR__ . "../../APP/conexion.php";
+require_once __DIR__ . "/../../APP/respuestas.php";
+require_once __DIR__ . "/../../APP/sesiones.php";
+require_once __DIR__ . "/../../APP/conexion.php";
 
 exigirMetodo("POST");
 
 $datos = leerJsonEntrada();
 
-// Acepta iniciar sesion unicamente con "usuario" y contraseña
+// Acepta iniciar sesion unicamente con "email" y contraseña
 $email = trim($datos["email"] ?? "");
 $password = $datos["password"] ?? "";
 
@@ -21,8 +20,8 @@ if ($email === "" || $password === "") {
 
 try {
     // Solo cogemos 1
-    $sql = "SELECT id, email, password_hash, rol
-            FROM usuarios
+    $sql = "SELECT id_usuario, nombre, email, contrasena, imagen
+            FROM usuario
             WHERE email = :email
             LIMIT 1";
     
@@ -41,7 +40,7 @@ try {
 }
 
 // Mensaje de fallo
-if (!$fila || !password_verify($password, $fila["password_hash"])) {
+if (!$fila || !password_verify($password, $fila["contrasena"])) {
     enviarJson([
         "ok" => false,
         "mensaje" => "Credenciales incorrectas"
@@ -49,9 +48,10 @@ if (!$fila || !password_verify($password, $fila["password_hash"])) {
 }
 
 $usuarioSesion = [
-    "id"    => $fila["id"],
-    "email" => $fila["email"],
-    "rol"   => $fila["rol"]
+    "id_usuario" => (int) $fila["id_usuario"],
+    "nombre"     => $fila["nombre"],
+    "email"      => $fila["email"],
+    "imagen"     => $fila["imagen"]
 ];
 
 guardarUsuarioEnSesion($usuarioSesion);
