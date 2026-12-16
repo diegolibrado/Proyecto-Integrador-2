@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Red Dead Rol</title>
+    <link rel="shortcut icon" href="../img/Logotipo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/inicioUsuario.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+        <a href="inicioUsuario.html"><img src="../img/Logotipo.png" alt="Logo" class="logo"></a>
+
+        <button class="boton-menu" id="botonMenu">☰</button>
+
+        <nav class="menu" id="menu">
+            <a href="inicioUsuario.html" class="activo">Inicio</a>
+            <a href="en-construccion.html">Mis campañas</a>
+            <a href="personajes.html">Personajes</a>
+            <a href="en-construccion.html">Mapa</a>
+        </nav>
+
+        <div class="usuario">
+            <a href="en-construccion.html">🔔</a>
+            <button class="boton-usuario" id="botonUsuario">
+                <span id="nombreCabecera">Usuario</span> ▾
+            </button>
+            <ul class="desplegable oculto" id="desplegable">
+                <li><a href="en-construccion.html">Mi perfil</a></li>
+                <li><a href="login.html" id="cerrarSesion">Cerrar sesión</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <div class="saludo">
+            <h1>Hola, <span id="nombreSaludo">Usuario</span></h1>
+            <div class="acciones">
+                <a href="en-construccion.html" class="boton">Unirme con código</a>
+                <a href="crear-personaje.html" class="boton">+ Crear personaje</a>
+                <a href="en-construccion.html" class="boton">+ Crear partida</a>
+                <a href="en-construccion.html" class="boton boton-rojo">+ Crear campaña</a>
+            </div>
+        </div>
+
+        <div class="columnas">
+
+            <!-- Columna izquierda -->
+            <div class="columna">
+                <section class="panel">
+                    <div class="panel-titulo">
+                        <h2>Próximas partidas</h2>
+                        <a href="en-construccion.html">Ver calendario</a>
+                    </div>
+                    <p class="vacio">No tienes próximas partidas.</p>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-titulo">
+                        <h2>Mis campañas</h2>
+                        <a href="en-construccion.html">Ver todas</a>
+                    </div>
+                    <p class="vacio">Aún no participas en ninguna campaña.</p>
+                </section>
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="columna">
+                <section class="panel">
+                    <div class="panel-titulo">
+                        <h2>Tablón de anuncios</h2>
+                    </div>
+                    <p class="vacio">No hay anuncios en el tablón.</p>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-titulo">
+                        <h2>Notificaciones</h2>
+                    </div>
+                    <p class="vacio">No tienes notificaciones pendientes.</p>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-titulo">
+                        <h2>Mis personajes</h2>
+                        <a href="personajes.html">Ver todos</a>
+                    </div>
+                    <p class="vacio">Aún no has creado ningún personaje.</p>
+                </section>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- PIE -->
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <h3>Funciones</h3>
+                <a href="personajes.html">Personajes</a>
+                <a href="en-construccion.html">Campañas</a>
+                <a href="en-construccion.html">Calendario</a>
+            </div>
+            <div>
+                <h3>Ayuda</h3>
+                <a href="en-construccion.html">Preguntas frecuentes</a>
+                <a href="en-construccion.html">Contacto</a>
+            </div>
+            <div>
+                <h3>Legal</h3>
+                <a href="en-construccion.html">Aviso legal</a>
+                <a href="en-construccion.html">Privacidad</a>
+            </div>
+            <div>
+                <h3>Conecta</h3>
+                <div class="redes">
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="Discord"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copy">© 2026 · Proyecto Integrador · Red Dead Rol</p>
+    </footer>
+
+    <script src="../JAVASCRIPT/menu.js"></script>
+    <script src="../JAVASCRIPT/inicioUsuario.js"></script>
+</body>
+</html>
