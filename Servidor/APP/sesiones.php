@@ -2,23 +2,23 @@
 require_once __DIR__ . "/respuestas.php";
 
 /**
- * Arranca la sesion de PHP con opciones seguras
+ * Arranca la sesion de PHP con opciones seguras en caso de que no este ya iniciada
  * @return void
  */
 function iniciarSesion() {
     if (session_status() === PHP_SESSION_NONE) {
-        session_set_cookie_params([
+        session_set_cookie_params([ // PHPSESSID
             "lifetime"  => 0,       // Se elimina al cerrar el navegador    
             "path"      => "/",     // Valida en todo el proyecto, tanto en cliente como en servidor
-            "httponly"  => true,    // JS no puede leer la cookie HPSESSID
-            "samesite"  => "Lax"
+            "httponly"  => true,    // JS no puede leer la cookie PHPSESSID
+            "samesite"  => "Lax"    // Por seguridad
         ]);
-        session_start();
+        session_start();            // Segun la cookie enviada, crea una nueva sesion o recupera la que ya tenia el navegador
     }
 }
 
 /**
- * Guarda los datos publicos del usuario en sesion, unicamente el nombre de usuario
+ * Guarda los datos publicos del usuario en sesion, nunca la contraseña
  * @param mixed $usuario
  * @return void
  */
@@ -29,7 +29,7 @@ function guardarUsuarioEnSesion($usuario) {
 }
 
 /**
- * Devuelve los datos del usuario autenticado o null si no existe la sesion
+ * Devuelve los datos del usuario autenticado en esta sesion o null si no existe la sesion
  */
 function obtenerUsuarioSesion() {
     iniciarSesion();
@@ -48,7 +48,7 @@ function exigirSesion() {
         enviarJson([
             "ok" => false,
             "mensaje" => "Acceso denegado. Debes iniciar sesión."
-        ]);
+        ], 401);
     }
 
     return $usuario;

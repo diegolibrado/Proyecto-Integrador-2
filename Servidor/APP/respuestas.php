@@ -14,7 +14,7 @@ function enviarJson($datos, $codigoHttp = 200) {
 /**
  * Comprueba que la peticion utiliza el metodo esperado
  * @param mixed $metodoEsperado
- * @return void
+ * @return
  */
 function exigirMetodo($metodoEsperado) {
     if ($_SERVER["REQUEST_METHOD"] !== strtoupper($metodoEsperado)) {
@@ -31,13 +31,13 @@ function exigirMetodo($metodoEsperado) {
  */
 function leerJsonEntrada() {
     $cuerpo = file_get_contents("php://input");
-    $datos = json_encode($cuerpo, true);
+    $datos = json_decode($cuerpo, true);
 
     if (!is_array($datos)) {
         enviarJson([
             "ok" => false,
             "mensaje" => "El formato JSON enviado no es valido"
-        ]);
+        ], 400 );
     }
 
     return $datos;
