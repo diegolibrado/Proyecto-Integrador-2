@@ -104,7 +104,7 @@ formulario.addEventListener("submit", function (evento) {
             }
 
             mostrarMensaje("Sesion iniciada correctamente.", "exito");
-            window.location.href = "dashboard.html";
+            window.location.href = "inicioUsuario.html";
         })
 
         // Si falla cualquier cosa, entra en el catch (Captura cualquier fallo de conexion, error en un JSON o
