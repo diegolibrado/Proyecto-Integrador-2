@@ -1,3 +1,12 @@
+:root {
+    --pergamino: #EADBB8;
+    --arena: #D5C198;
+    --marron: #2E1D13;
+    --marron-medio: #3F281A;
+    --rojo: #8E1B12;
+    --dorado: #C9A24A;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -273,6 +282,7 @@ h3 {
     color: var(--pergamino);
     font-size: 14px;
     margin-bottom: 6px;
+    text-decoration: none;
 }
 
 .pie-columnas a:hover {
