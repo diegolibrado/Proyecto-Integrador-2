@@ -1,5 +1,5 @@
 // Ruta a la API del login
-const URL_API_LOGIN = "../../Servidor/API/login.php";
+const URL_API_LOGIN = "../../Servidor/PUBLIC/API/login.php";
 
 // Elementos del HTML
 const formulario = document.getElementById("formulario-login");
@@ -56,7 +56,7 @@ formulario.addEventListener("submit", function (evento) {
 
     // Construimos el JSON que se enviara al servidor
     const datosLogin = {
-        usuario: usuario,
+        email: usuario,
         password: password
     };
     const jsonEnvio = JSON.stringify(datosLogin);
