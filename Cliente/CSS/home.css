@@ -1,0 +1,319 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lora', serif;
+    color: #2E1D13;
+    background-color: #EADBB8;
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.centro {
+    text-align: center;
+}
+
+/* CABECERA */
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #2E1D13;
+    border-bottom: 3px solid #8E1B12;
+}
+
+.cabecera-izq, .cabecera-der, .menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid #C9A24A;
+    overflow: hidden;
+    display: block;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.menu a {
+    color: #EADBB8;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #C9A24A;
+}
+
+/* BOTONES */
+.btn-oeste {
+    display: inline-block;
+    padding: 9px 18px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-size: 13px;
+    background-color: #8E1B12;
+    color: #EADBB8;
+    border: 2px solid #C9A24A;
+    border-radius: 4px;
+}
+
+.btn-login:hover {
+    background-color: #2E1D13;
+    color: #C9A24A;
+    border-color: #C9A24A;
+}
+
+/* Hover para Registrarse / Crear cuenta (cambia a dorado con texto y borde marrón oscuro) */
+.btn-registro:hover {
+    background-color: #C9A24A;
+    color: #2E1D13;
+    border-color: #2E1D13;
+}
+/* SECCIONES (Alternando dos tonos cálidos de pergamino/marrón claro) */
+.seccion-clara {
+    padding: 60px 0;
+    background-color: #EADBB8;
+    border-bottom: 2px solid #C9A24A;
+}
+
+.seccion-arena {
+    padding: 60px 0;
+    background-color: #D5C198;
+    border-bottom: 2px solid #C9A24A;
+}
+
+.titulo-centro {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #2E1D13;
+}
+
+/* REJILLAS */
+.rejilla-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.rejilla-hero {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.caja-imagen-hero {
+    background-color: #3F281A;
+    border: 4px solid #2E1D13;
+    border-radius: 6px;
+    height: 400px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.caja-imagen-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.rejilla-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.fila-espacio {
+    margin-bottom: 50px;
+}
+
+/* TEXTOS Y CAJAS */
+h1 {
+    font-family: 'Rye', serif;
+    font-size: 38px;
+    color: #2E1D13;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    color: #2E1D13;
+    margin-bottom: 10px;
+}
+
+.botones-hero {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.caja-imagen {
+    background-color: #3F281A;
+    border: 3px solid #2E1D13;
+    border-radius: 6px;
+    height: 260px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.caja-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* TARJETAS */
+.tarjeta {
+    background-color: #EADBB8;
+    border: 2px solid #2E1D13;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.tarjeta h3 {
+    color: #8E1B12;
+}
+
+.tarjeta-icono {
+    border: 2px solid #2E1D13;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.tarjeta-icono img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ROLES (Dos formas de jugar - cajas iguales y emblemas) */
+#roles .rejilla-2 {
+    align-items: stretch;
+}
+
+.tarjeta-rol {
+    background-color: #EADBB8;
+    border: 2px solid #2E1D13;
+    border-radius: 6px;
+    padding: 30px 25px;
+    text-align: center;
+}
+
+.tarjeta-rol h3 {
+    color: #8E1B12;
+}
+
+.icono-rol {
+    width: 110px;
+    height: 110px;
+    overflow: hidden;
+    margin: 0 auto 15px auto;
+}
+
+.icono-rol img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.pie {
+    background-color: var(--marron);
+    color: var(--pergamino);
+    border-top: 4px solid var(--rojo);
+    padding: 45px 5% 25px;
+}
+
+.pie-columnas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.pie h3 {
+    color: var(--dorado);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.pie-columnas a {
+    display: block;
+    color: var(--pergamino);
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.pie-columnas a:hover {
+    color: var(--dorado);
+}
+
+/* Iconos de redes sociales (círculos con borde dorado) */
+.redes {
+    display: flex;
+    gap: 8px;
+}
+
+.redes a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--dorado);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.redes a:hover {
+    background-color: var(--rojo);
+    color: var(--pergamino);
+}
+
+.copy {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid var(--dorado);
+    font-size: 13px;
+}
+/* MÓVIL */
+@media (max-width: 768px) {
+    .cabecera {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .rejilla-hero, .rejilla-2, .rejilla-4 {
+        grid-template-columns: 1fr;
+    }
+}

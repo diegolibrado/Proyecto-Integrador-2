@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Manager | Viejo Oeste</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&family=Rye&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/home.css">
+    <link rel="icon" type="image/png" href="../img/Logotipo.png">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+        <div class="cabecera-izq">
+            <a href="index.html" class="logo">
+                <img src="../img/Logotipo.png" alt="Logo del proyecto">
+            </a>
+            <nav class="menu">
+                <a href="#funciones">Funciones</a>
+                <a href="#como-funciona">Cómo funciona</a>
+                <a href="#roles">Sobre nosotros</a>
+            </nav>
+        </div>
+        <div class="botones-cabecera">
+            <a href="login.html" class="btn-oeste btn-login">Inicia sesión</a>
+            <a href="login.html?modo=registro" class="btn-oeste btn-registro">Regístrate</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- PORTADA (HERO) -->
+        <section class="seccion-clara">
+            <div class="contenedor rejilla-hero">
+                <div>
+                    <h1>Organiza tus campañas de rol del Viejo Oeste</h1>
+                    <p>Gestiona tus partidas, controla las fichas de tu banda y dirige cada duelo desde un único tablón
+                        ambientado en la frontera.</p>
+                    <div class="botones-hero">
+                        <a href="login.html" id="btn-cta-login" class="btn-oeste btn-login">Inicia sesión</a>
+                        <a href="login.html?modo=registro" class="btn-oeste btn-registro">Crea tu cuenta</a>
+                    </div>
+                </div>
+                <div class="caja-imagen-hero">
+                    <img src="../img/Banner_Header.jpeg" alt="Ilustración del Oeste">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 TARJETAS -->
+        <section id="funciones" class="seccion-arena">
+            <div class="contenedor">
+                <h2 class="titulo-centro">Todo lo que necesita tu partida</h2>
+                <div class="rejilla-4">
+                    <div class="tarjeta">
+                        <div class="tarjeta-icono">
+                            <img src="../img/Banner_Campañas.jpeg" alt="Campañas y sesiones">
+                        </div>
+                        <h3>Campañas y sesiones</h3>
+                        <p>Organiza tus aventuras desde partidas sueltas hasta largas campañas.</p>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="tarjeta-icono">
+                            <img src="../img/Banner_Ficha_Personaje.jpeg" alt="Fichas de personaje">
+                        </div>
+                        <h3>Fichas de personaje</h3>
+                        <p>Controla vida, resistencia, inventario y notas en tiempo real.</p>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="tarjeta-icono">
+                            <img src="../img/Banner_Mapa.jpeg" alt="Mapa del mundo">
+                        </div>
+                        <h3>Mapa del mundo</h3>
+                        <p>Ubica pueblos, escondites y rutas por toda la frontera.</p>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="tarjeta-icono">
+                            <img src="../img/Banner_Panel_Sheriff.jpeg" alt="Panel del Sheriff">
+                        </div>
+                        <h3>Panel del Sheriff</h3>
+                        <p>Herramientas para el Game Master: NPCs, avisos y control de banda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUES ALTERNOS -->
+        <section id="como-funciona" class="seccion-clara">
+            <div class="contenedor">
+                <div class="rejilla-2 fila-espacio">
+                    <div class="caja-imagen">
+                        <img src="../img/Banner_Calendario.jpeg" alt="Calendario y tablón de partidas">
+                    </div>
+                    <div>
+                        <h3>Calendario y tablón de partidas</h3>
+                        <p>Consulta las próximas sesiones por colores de campaña y mantén a toda la mesa informada.</p>
+                    </div>
+                </div>
+
+                <div class="rejilla-2 fila-espacio">
+                    <div>
+                        <h3>Fichas de personaje vivas</h3>
+                        <p>Edita puntos de vida, modificadores y notas durante la partida sin perder el ritmo.</p>
+                    </div>
+                    <div class="caja-imagen">
+                        <img src="../img/Banner_Ficha_Personaje.jpeg" alt="Fichas de personaje vivas">
+                    </div>
+                </div>
+
+                <div class="rejilla-2">
+                    <div class="caja-imagen">
+                        <img src="../img/Banner_Mapa_Cuadricula.jpeg" alt="Mapa en cuadrícula">
+                    </div>
+                    <div>
+                        <h3>Mapa en cuadrícula</h3>
+                        <p>Prepara emboscadas y duelos al mediodía con referencias visuales claras.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROLES -->
+        <section id="roles" class="seccion-arena">
+            <div class="contenedor">
+                <h2 class="titulo-centro">Dos formas de jugar</h2>
+                <div class="rejilla-2">
+                    <div class="tarjeta-rol">
+                        <div class="icono-rol">
+                            <img src="../img/Logo_Game_Master.png" alt="Sheriff Game Master">
+                        </div>
+                        <h3>Sheriff (Game Master)</h3>
+                        <p>Crea el mundo, gestiona los NPCs, controla las sesiones y guía a los forajidos por la
+                            aventura.</p>
+                    </div>
+
+                    <div class="tarjeta-rol">
+                        <div class="icono-rol">
+                            <img src="../img/Logo_Sheriff.png" alt="Jugador">
+                        </div>
+                        <h3>Jugador</h3>
+                        <p>Crea tu personaje, gestiona tu equipo, tira dados y escribe tu propia leyenda en el Oeste.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA FINAL -->
+        <section class="seccion-clara centro">
+            <a href="en_construccion.html" class="btn-oeste">Empieza tu campaña</a>
+        </section>
+    </main>
+    <!-- PIE -->
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <h3>Funciones</h3>
+                <a href="personajes.html">Personajes</a>
+                <a href="en-construccion.html">Campañas</a>
+                <a href="en-construccion.html">Calendario</a>
+            </div>
+            <div>
+                <h3>Ayuda</h3>
+                <a href="en-construccion.html">Preguntas frecuentes</a>
+                <a href="en-construccion.html">Contacto</a>
+            </div>
+            <div>
+                <h3>Legal</h3>
+                <a href="en-construccion.html">Aviso legal</a>
+                <a href="en-construccion.html">Privacidad</a>
+            </div>
+            <div>
+                <h3>Conecta</h3>
+                <div class="redes">
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="Discord"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copy">© 2026 · Proyecto Integrador · Red Dead Rol</p>
+    </footer>
+
+    <script src="../JAVASCRIPT/landing.js"></script>
+</body>
+
+</html>
