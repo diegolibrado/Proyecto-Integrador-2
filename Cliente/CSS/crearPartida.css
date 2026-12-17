@@ -1,0 +1,371 @@
+/* =========================================================
+   crearPartida.css
+   Estilos de la página Crear partida.
+   Colores y fuentes iguales que la landing page.
+   ========================================================= */
+
+/* Colores */
+:root {
+    --pergamino: #EADBB8;       /* fondo claro */
+    --arena: #D5C198;           /* fondo de los bloques */
+    --marron: #2E1D13;          /* cabecera, pie y texto */
+    --marron-medio: #3F281A;
+    --rojo: #8E1B12;
+    --dorado: #C9A24A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cabecera arriba, contenido en medio y pie siempre abajo */
+body {
+    font-family: 'Lora', serif;
+    background-color: var(--pergamino);
+    color: var(--marron);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-family: 'Rye', serif;
+}
+
+h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+a {
+    color: var(--marron);
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ---------- CABECERA ---------- */
+.cabecera {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 12px 5%;
+    background-color: var(--marron);
+    border-bottom: 3px solid var(--rojo);
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: var(--pergamino);
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+}
+
+.menu a:hover,
+.menu a.activo {
+    color: var(--dorado);
+}
+
+.boton-menu {
+    display: none;              /* solo se ve en el móvil */
+}
+
+.usuario {
+    margin-left: auto;          /* empuja este bloque a la derecha */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+.usuario a {
+    color: var(--pergamino);
+}
+
+.boton-usuario {
+    background: none;
+    border: none;
+    color: var(--pergamino);
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.desplegable {
+    position: absolute;
+    right: 0;
+    top: 35px;
+    width: 160px;
+    background-color: var(--marron-medio);
+    border: 1px solid var(--dorado);
+    border-radius: 4px;
+}
+
+.desplegable a {
+    display: block;
+    padding: 8px 16px;
+    color: var(--pergamino);
+}
+
+.desplegable a:hover {
+    color: var(--dorado);
+}
+
+/* Clase para esconder cosas desde JavaScript */
+.oculto {
+    display: none;
+}
+
+/* ---------- CONTENIDO ---------- */
+.contenido {
+    flex: 1;                    /* empuja el pie abajo */
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 0 40px;
+}
+
+/* Ruta "Mis campañas / Nueva partida" */
+.migas {
+    font-size: 13px;
+    color: var(--marron-medio);
+    margin-bottom: 8px;
+}
+
+.migas a {
+    color: var(--rojo);
+}
+
+.migas a:hover {
+    text-decoration: underline;
+}
+
+.contenido h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+/* ---------- FORMULARIO ---------- */
+.panel {
+    background-color: var(--arena);
+    border: 2px solid var(--marron);
+    border-radius: 6px;
+    padding: 25px;
+}
+
+.panel h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+/* Fecha y hora en la misma fila */
+.fila {
+    display: flex;
+    gap: 15px;
+}
+
+.fila .campo {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--marron);
+    background-color: var(--pergamino);
+    border: 1px solid var(--marron-medio);
+    border-radius: 4px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--dorado);
+    box-shadow: 0 0 0 2px var(--dorado);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Campo con error: borde rojo */
+.campo-error {
+    border-color: var(--rojo);
+}
+
+/* Mensaje de error debajo de cada campo */
+.error {
+    color: var(--rojo);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* ---------- BOTONES ---------- */
+.botones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--pergamino);
+    background-color: var(--marron);
+    border: 2px solid var(--marron);
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: var(--dorado);
+    border-color: var(--dorado);
+    color: var(--marron);
+}
+
+.boton-rojo {
+    background-color: var(--rojo);
+    border-color: var(--rojo);
+}
+
+/* Igual que el botón "Entrar" del login */
+.boton-rojo:hover {
+    background-color: #c42323;
+    border-color: #c42323;
+    color: var(--pergamino);
+}
+
+/* ---------- PIE ---------- */
+.pie {
+    background-color: var(--marron);
+    color: var(--pergamino);
+    border-top: 4px solid var(--rojo);
+    padding: 45px 5% 25px;
+}
+
+.pie-columnas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.pie h3 {
+    color: var(--dorado);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.pie-columnas a {
+    display: block;
+    color: var(--pergamino);
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.pie-columnas a:hover {
+    color: var(--dorado);
+}
+
+/* Iconos de redes sociales */
+.redes {
+    display: flex;
+    gap: 8px;
+}
+
+.redes a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--dorado);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.redes a:hover {
+    background-color: var(--dorado);
+    color: var(--marron);
+}
+
+.copy {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid var(--dorado);
+    font-size: 13px;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: sepia(1) saturate(3) hue-rotate(-10deg);
+}
+
+/* ---------- MÓVIL ---------- */
+@media (max-width: 768px) {
+    .cabecera {
+        flex-wrap: wrap;
+    }
+
+    .boton-menu {
+        display: block;
+        background: none;
+        border: none;
+        color: var(--pergamino);
+        font-size: 26px;
+        cursor: pointer;
+    }
+
+    /* En el móvil el menú está escondido hasta pulsar ☰ */
+    .menu {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .menu.abierto {
+        display: flex;
+    }
+
+    /* Fecha y hora una debajo de otra */
+    .fila {
+        flex-direction: column;
+        gap: 0;
+    }
+}

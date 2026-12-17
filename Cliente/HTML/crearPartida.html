@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear partida | Red Dead Rol</title>
+    <link rel="shortcut icon" href="../img/Logotipo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/crearPartida.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+        <a href="inicioUsuario.html"><img src="../img/Logotipo.png" alt="Logo" class="logo"></a>
+
+        <button class="boton-menu" id="botonMenu">☰</button>
+
+        <nav class="menu" id="menu">
+            <a href="inicioUsuario.html">Inicio</a>
+            <a href="en_construccion.html" class="activo">Mis campañas</a>
+            <a href="en_construccion.html">Personajes</a>
+            <a href="en_construccion.html">Mapa</a>
+        </nav>
+
+        <div class="usuario">
+            <a href="en_construccion.html"><i class="fa-solid fa-bell"></i></a>
+            <button class="boton-usuario" id="botonUsuario">
+                <span id="nombreCabecera">Usuario</span> ▾
+            </button>
+            <ul class="desplegable oculto" id="desplegable">
+                <li><a href="en_construccion.html">Mi perfil</a></li>
+                <li><a href="login.html" id="cerrarSesion">Cerrar sesión</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <p class="migas"><a href="en_construccion.html">Mis campañas</a> / Nueva partida</p>
+        <h1>Crear partida</h1>
+
+        <form id="formularioPartida" novalidate>
+
+            <section class="panel">
+                <h2>Datos de la partida</h2>
+
+                <div class="campo">
+                    <label for="titulo">Título de la partida</label>
+                    <input type="text" id="titulo" placeholder="Ej: Duelo al amanecer">
+                    <p class="error" id="errorTitulo"></p>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="fecha">Fecha</label>
+                        <input type="date" id="fecha">
+                        <p class="error" id="errorFecha"></p>
+                    </div>
+
+                    <div class="campo">
+                        <label for="hora">Hora</label>
+                        <input type="time" id="hora">
+                        <p class="error" id="errorHora"></p>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="campana">Campaña</label>
+                    <select id="campana">
+                        <option value="">Selecciona una campaña</option>
+                        <option value="1">Forajidos de Valentine</option>
+                        <option value="2">Fiebre del oro</option>
+                        <option value="4">El último tren a Blackwater</option>
+                    </select>
+                    <p class="error" id="errorCampana"></p>
+                </div>
+
+                <div class="campo">
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" rows="4" placeholder="¿Qué pasará en esta sesión?"></textarea>
+                    <p class="error" id="errorDescripcion"></p>
+                </div>
+            </section>
+
+            <div class="botones">
+                <a href="inicioUsuario.html" class="boton">Cancelar</a>
+                <button type="submit" class="boton boton-rojo">Crear partida</button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- PIE -->
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <h3>Funciones</h3>
+                <a href="en_construccion.html">Personajes</a>
+                <a href="en_construccion.html">Campañas</a>
+                <a href="en_construccion.html">Calendario</a>
+            </div>
+            <div>
+                <h3>Ayuda</h3>
+                <a href="en_construccion.html">Preguntas frecuentes</a>
+                <a href="en_construccion.html">Contacto</a>
+            </div>
+            <div>
+                <h3>Legal</h3>
+                <a href="en_construccion.html">Aviso legal</a>
+                <a href="en_construccion.html">Privacidad</a>
+            </div>
+            <div>
+                <h3>Conecta</h3>
+                <div class="redes">
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="Discord"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copy">© 2026 · Proyecto Integrador · Red Dead Rol</p>
+    </footer>
+
+    <script src="../JAVASCRIPT/menu.js"></script>
+    <script src="../JAVASCRIPT/crearPartida.js"></script>
+</body>
+</html>

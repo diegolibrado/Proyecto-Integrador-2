@@ -180,10 +180,11 @@ ul {
     border-color: var(--rojo);
 }
 
+/* Al pasar el ratón se aclara el rojo, igual que el botón "Entrar" del login */
 .boton-rojo:hover {
-    background-color: var(--marron);
-    border-color: var(--dorado);
-    color: var(--dorado);
+    background-color: #c42323;
+    border-color: #c42323;
+    color: var(--pergamino);
 }
 
 /* ---------- COLUMNAS ---------- */
