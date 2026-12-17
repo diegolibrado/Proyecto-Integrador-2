@@ -37,7 +37,7 @@ function leerJsonEntrada() {
         enviarJson([
             "ok" => false,
             "mensaje" => "El formato JSON enviado no es valido"
-        ], 400 );
+        ], 400);
     }
 
     return $datos;

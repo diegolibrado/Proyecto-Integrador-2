@@ -70,7 +70,7 @@ ul {
 }
 
 .menu a {
-    color: var(--pergamino);
+    color: rgb(53, 21, 21);
     font-family: 'Cinzel', serif;
     font-size: 14px;
 }
@@ -90,6 +90,10 @@ ul {
     align-items: center;
     gap: 20px;
     position: relative;
+}
+
+.usuario a{
+    color: var(--pergamino);
 }
 
 .boton-usuario {
@@ -293,7 +297,7 @@ ul {
 }
 
 .redes a:hover {
-    background-color: var(--rojo);
+    background-color: var(--dorado);
     color: var(--pergamino);
 }
 
