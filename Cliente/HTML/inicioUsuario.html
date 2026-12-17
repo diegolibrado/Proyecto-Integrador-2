@@ -12,29 +12,7 @@
 <body>
 
     <!-- CABECERA -->
-    <header class="cabecera">
-        <a href="inicioUsuario.html"><img src="../img/Logotipo.png" alt="Logo" class="logo"></a>
-
-        <button class="boton-menu" id="botonMenu">☰</button>
-
-        <nav class="menu" id="menu">
-            <a href="inicioUsuario.html" class="activo">Inicio</a>
-            <a href="en_construccion.html">Mis campañas</a>
-            <a href="en_construccion.html">Personajes</a>
-            <a href="en_construccion.html">Mapa</a>
-        </nav>
-
-        <div class="usuario">
-            <a href="en_construccion.html"><i class="fa-solid fa-bell"></i></a>
-            <button class="boton-usuario" id="botonUsuario">
-                <span id="nombreCabecera">Usuario</span> ▾
-            </button>
-            <ul class="desplegable oculto" id="desplegable">
-                <li><a href="en_construccion.html">Mi perfil</a></li>
-                <li><a href="login.html" id="cerrarSesion">Cerrar sesión</a></li>
-            </ul>
-        </div>
-    </header>
+    <div class="header"></div>
 
     <!-- CONTENIDO -->
     <main class="contenido">
@@ -42,10 +20,10 @@
         <div class="saludo">
             <h1>Hola, <span id="nombreSaludo">Usuario</span></h1>
             <div class="acciones">
-                <a href="en_construccion.html" class="boton">Unirme con código</a>
-                <a href="en_construccion.html" class="boton">+ Crear personaje</a>
-                <a href="crearPartida.html" class="boton">+ Crear partida</a>
-                <a href="en_construccion.html" class="boton boton-rojo">+ Crear campaña</a>
+                <a href="enConstruccion.html" class="boton">Unirme con código</a>
+                <a href="crearPersonaje.html" class="boton">+ Crear personaje</a>
+                <a href="enConstruccion.html" class="boton">+ Crear partida</a>
+                <a href="enConstruccion.html" class="boton boton-rojo">+ Crear campaña</a>
             </div>
         </div>
 
@@ -57,6 +35,7 @@
                     <div class="panel-titulo">
                         <h2>Próximas partidas</h2>
                         <a href="en_construccion.html">Ver calendario</a>
+                        <a href="enConstruccion.html">Ver calendario</a>
                     </div>
                     <p class="vacio">No tienes próximas partidas.</p>
                 </section>
@@ -64,7 +43,7 @@
                 <section class="panel">
                     <div class="panel-titulo">
                         <h2>Mis campañas</h2>
-                        <a href="en_construccion.html">Ver todas</a>
+                        <a href="enConstruccion.html">Ver todas</a>
                     </div>
                     <p class="vacio">Aún no participas en ninguna campaña.</p>
                 </section>
@@ -99,37 +78,10 @@
     </main>
 
     <!-- PIE -->
-    <footer class="pie">
-        <div class="pie-columnas">
-            <div>
-                <h3>Funciones</h3>
-                <a href="en_construccion.html">Personajes</a>
-                <a href="en_construccion.html">Campañas</a>
-                <a href="en_construccion.html">Calendario</a>
-            </div>
-            <div>
-                <h3>Ayuda</h3>
-                <a href="en_construccion.html">Preguntas frecuentes</a>
-                <a href="en_construccion.html">Contacto</a>
-            </div>
-            <div>
-                <h3>Legal</h3>
-                <a href="en_construccion.html">Aviso legal</a>
-                <a href="en_construccion.html">Privacidad</a>
-            </div>
-            <div>
-                <h3>Conecta</h3>
-                <div class="redes">
-                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" title="Discord"><i class="fa-brands fa-discord"></i></a>
-                    <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-                </div>
-            </div>
-        </div>
-        <p class="copy">© 2026 · Proyecto Integrador · Red Dead Rol</p>
-    </footer>
+    <div class="footer"></div>
 
     <script src="../JAVASCRIPT/menu.js"></script>
     <script src="../JAVASCRIPT/inicioUsuario.js"></script>
+    <script src="../JAVASCRIPT/componentes.js"></script>
 </body>
 </html>

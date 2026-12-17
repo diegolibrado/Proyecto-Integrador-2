@@ -1,0 +1,338 @@
+/* ESTILO GENERAL */
+body {
+    margin: 0;
+    font-family: 'Lora', serif;
+    background-color: #EADBB8;
+    color: #2E1D13;
+    line-height: 1.6;
+}
+
+h1 {
+    font-family: 'Rye', serif;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+/* CABECERA */
+.cabecera, .menu, .usuario {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.cabecera {
+    padding: 12px 5%;
+    background-color: #2E1D13;
+    border-bottom: 3px solid #8E1B12;
+}
+.logo {
+    width: 50px;
+    height: 50px;
+}
+.menu a, .usuario a {
+    color: #EADBB8;
+    text-decoration: none;
+    font-size: 14px;
+}
+.menu a {
+    font-family: 'Cinzel', serif;
+}
+.menu a:hover, .menu a.activo, .desplegable a:hover {
+    color: #C9A24A;
+}
+.usuario {
+    margin-left: auto;
+    position: relative;
+}
+.boton-usuario {
+    background: none;
+    border: none;
+    color: #EADBB8;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+.desplegable {
+    position: absolute;
+    right: 0;
+    top: 35px;
+    width: 160px;
+    background-color: #3F281A;
+    border: 1px solid #C9A24A;
+    border-radius: 4px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.desplegable a {
+    display: block;
+    padding: 8px 16px;
+}
+.oculto, .boton-menu, #imagen {
+    display: none;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.ruta, .descripcion, .textoProgreso span {
+    color: #3F281A;
+    font-size: 12px;
+}
+.descripcion {
+    font-size: 14px;
+    margin-top: 0;
+}
+.contenedor, .fila {
+    display: flex;
+    gap: 15px;
+}
+.contenedor {
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 25px;
+}
+.retrato, .bloque {
+    background-color: #D5C198;
+    border: 2px solid #2E1D13;
+    border-radius: 6px;
+    padding: 20px;
+}
+.retrato { width: 25%; }
+.derecha { width: 75%; }
+.bloque { margin-bottom: 15px; }
+.fila > div { width: 50%; }
+
+/* RETRATO DEL PERSONAJE */
+.imagen {
+    height: 300px;
+    background-color: #3F281A;
+    border: 2px solid #2E1D13;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.btnSubir {
+    display: block;
+    text-align: center;
+    padding: 8px;
+}
+.progreso {
+    margin-top: 15px;
+}
+.textoProgreso {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+.barra {
+    height: 8px;
+    background-color: #EADBB8;
+    border: 1px solid #3F281A;
+    border-radius: 10px;
+}
+
+/* CAMPOS DEL FORMULARIO */
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    background-color: #EADBB8;
+    color: #2E1D13;
+    border: 1px solid #3F281A;
+    border-radius: 5px;
+    font-family: 'Lora', serif;
+    box-sizing: border-box;
+}
+textarea {
+    resize: vertical;
+    min-height: 35px;
+    margin-bottom: 0;
+}
+
+/* ESTADISTICAS INICIALES */
+.estadistica {
+    display: flex;
+    align-items: center;
+    background-color: #EADBB8;
+    border: 1px solid #3F281A;
+    border-radius: 5px;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+.estadistica label {
+    margin: 0 auto 0 0;
+}
+.estadistica input {
+    width: 45px;
+    margin: 0;
+    padding: 5px;
+    text-align: center;
+    border: none;
+    appearance: textfield;
+}
+.estadistica input::-webkit-inner-spin-button,
+.estadistica input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+.estadistica button {
+    background-color: #D5C198;
+    color: #2E1D13;
+    border: 1px solid #3F281A;
+    border-radius: 4px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+.estadistica button:hover {
+    background-color: #C9A24A;
+}
+#puntosDisponibles {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* MENSAJES DE ERROR */
+.error, .errorCampo {
+    color: #8E1B12;
+    font-size: 13px;
+}
+.errorCampo {
+    font-size: 12px;
+    margin: -10px 0 15px;
+}
+#errorHistoria { margin-top: 0; }
+.error:empty, .errorCampo:empty { display: none; }
+
+/* BOTONES */
+.botones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+.btnSubir, #btnCancelar, #btnCrear {
+    background-color: #8E1B12;
+    color: #EADBB8;
+    border: 2px solid #C9A24A;
+    border-radius: 4px;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+#btnCancelar, #btnCrear {
+    padding: 10px 20px;
+    text-decoration: none;
+}
+#btnCancelar {
+    background-color: #2E1D13;
+}
+.btnSubir:hover {
+    background-color: #2E1D13;
+    color: #C9A24A;
+}
+#btnCancelar:hover, #btnCrear:hover {
+    background-color: #C9A24A;
+    color: #2E1D13;
+    border-color: #2E1D13;
+}
+
+/* PIE DE PAGINA */
+.pie {
+    background-color: #2E1D13;
+    color: #EADBB8;
+    border-top: 4px solid #8E1B12;
+    padding: 45px 5% 25px;
+}
+.pie-columnas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.pie h3 {
+    color: #C9A24A;
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+.pie-columnas a {
+    display: block;
+    color: #EADBB8;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.pie-columnas a:hover {
+    color: #C9A24A;
+}
+.redes {
+    display: flex;
+    gap: 8px;
+}
+.redes a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #C9A24A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+.redes a:hover {
+    background-color: #8E1B12;
+    color: #EADBB8;
+}
+.copy {
+    margin: 30px 0 0;
+    padding-top: 15px;
+    border-top: 1px solid #C9A24A;
+    font-size: 13px;
+}
+
+/* ADAPTACION PARA MOVILES */
+@media (max-width: 768px) {
+    .cabecera { flex-wrap: wrap; }
+    .boton-menu {
+        display: block;
+        background: none;
+        border: none;
+        color: #EADBB8;
+        font-size: 26px;
+        cursor: pointer;
+    }
+    .menu {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .menu.abierto { display: flex; }
+    .contenedor, .fila { display: block; }
+    .retrato, .derecha, .fila > div {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .retrato { margin-bottom: 20px; }
+}
