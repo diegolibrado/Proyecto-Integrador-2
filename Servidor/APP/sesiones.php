@@ -55,7 +55,7 @@ function exigirSesion() {
 }
 
 /**
-* Destruye completamente la sesion y borra la cookie deel navegador
+* Destruye completamente la sesion y borra la cookie del navegador
 * @return
 */
 function cerrarSesion() {

@@ -20,7 +20,7 @@ function exigirMetodo($metodoEsperado) {
     if ($_SERVER["REQUEST_METHOD"] !== strtoupper($metodoEsperado)) {
         enviarJson([
             "ok" => false,
-            "mensaje" => "Método HTTP no permitido, Se esperaba " . strtoupper($metodoEsperado) . "."
+            "mensaje" => "Método HTTP no permitido. Se esperaba " . strtoupper($metodoEsperado) . "."
         ], 405);
     }
 }
