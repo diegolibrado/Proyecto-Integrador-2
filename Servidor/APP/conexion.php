@@ -25,3 +25,30 @@ try {
     ]);
     exit;
 }
+
+/* ============================================================
+   DOCUMENTACION DEL ARCHIVO
+   ------------------------------------------------------------
+   Este archivo no define funciones: crea la conexion PDO a
+   MySQL y deja disponible la variable $conexion para
+   cualquier endpoint que lo incluya con require_once.
+
+   Flujo del script:
+   1. Incluye "config.php" para leer las constantes de BD.
+   2. Monta el DSN (cadena de conexion): host + puerto + nombre
+      de la base de datos + juego de caracteres.
+   3. Crea el objeto PDO con tres atributos de seguridad:
+      - ERRMODE_EXCEPTION      : los errores SQL lanzan
+                                 excepciones en vez de fallar
+                                 en silencio.
+      - DEFAULT_FETCH_MODE     : fetch() devuelve arrays
+                                 asociativos por defecto.
+      - EMULATE_PREPARES false : usa consultas preparadas
+                                 reales de MySQL (proteccion
+                                 contra inyeccion SQL).
+   4. Si la conexion falla (PDOException):
+      - Registra el error real en el log interno de PHP con
+        error_log().
+      - Devuelve un 500 con un JSON generico que no expone
+        datos internos y corta la ejecucion con exit().
+   ============================================================ */
