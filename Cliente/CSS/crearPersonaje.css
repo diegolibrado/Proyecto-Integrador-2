@@ -234,7 +234,7 @@ textarea {
 .btnSubir, #btnCancelar, #btnCrear {
     background-color: #8E1B12;
     color: #EADBB8;
-    border: 2px solid #C9A24A;
+    border: none;
     border-radius: 4px;
     font-family: 'Cinzel', serif;
     font-size: 13px;

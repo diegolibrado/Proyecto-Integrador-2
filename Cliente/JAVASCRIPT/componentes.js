@@ -6,18 +6,18 @@ const HTML_HEADER = `
 
         <nav class="menu" id="menu">
             <a href="inicioUsuario.html" class="activo">Inicio</a>
-            <a href="en-construccion.html">Mis campañas</a>
+            <a href="enConstruccion.html">Mis campañas</a>
             <a href="personajes.html">Personajes</a>
-            <a href="en-construccion.html">Mapa</a>
+            <a href="enConstruccion.html">Mapa</a>
         </nav>
 
         <div class="usuario">
-            <a href="en-construccion.html"><i class="fa-solid fa-bell"></i></a>
+            <a href="enConstruccion.html"><i class="fa-solid fa-bell"></i></a>
             <button class="boton-usuario" id="botonUsuario">
                 <span id="nombreCabecera">Usuario</span> ▾
             </button>
             <ul class="desplegable oculto" id="desplegable">
-                <li><a href="en-construccion.html">Mi perfil</a></li>
+                <li><a href="enConstruccion.html">Mi perfil</a></li>
                 <li><a href="login.html" id="cerrarSesion">Cerrar sesión</a></li>
             </ul>
         </div>
@@ -30,18 +30,18 @@ const HTML_FOOTER = `
             <div>
                 <h3>Funciones</h3>
                 <a href="personajes.html">Personajes</a>
-                <a href="en-construccion.html">Campañas</a>
-                <a href="en-construccion.html">Calendario</a>
+                <a href="enConstruccion.html">Campañas</a>
+                <a href="enConstruccion.html">Calendario</a>
             </div>
             <div>
                 <h3>Ayuda</h3>
-                <a href="en-construccion.html">Preguntas frecuentes</a>
-                <a href="en-construccion.html">Contacto</a>
+                <a href="enConstruccion.html">Preguntas frecuentes</a>
+                <a href="enConstruccion.html">Contacto</a>
             </div>
             <div>
                 <h3>Legal</h3>
-                <a href="en-construccion.html">Aviso legal</a>
-                <a href="en-construccion.html">Privacidad</a>
+                <a href="enConstruccion.html">Aviso legal</a>
+                <a href="enConstruccion.html">Privacidad</a>
             </div>
             <div>
                 <h3>Conecta</h3>

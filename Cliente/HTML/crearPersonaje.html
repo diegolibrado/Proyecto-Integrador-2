@@ -11,30 +11,8 @@
 </head>
 <body>
 
-    <!-- Cabecera con el logo y la navegacion -->
-    <header class="cabecera">
-        <a href="inicioUsuario.html"><img src="../img/Logotipo.png" alt="Logo" class="logo"></a>
-
-        <button class="boton-menu" id="botonMenu">☰</button>
-
-        <nav class="menu" id="menu">
-            <a href="inicioUsuario.html">Inicio</a>
-            <a href="enConstruccion.html">Mis campañas</a>
-            <a href="personajes.html" class="activo">Personajes</a>
-            <a href="enConstruccion.html">Mapa</a>
-        </nav>
-
-        <div class="usuario">
-            <a href="enConstruccion.html">🔔</a>
-            <button class="boton-usuario" id="botonUsuario">
-                <span id="nombreCabecera">Usuario</span> ▾
-            </button>
-            <ul class="desplegable oculto" id="desplegable">
-                <li><a href="enConstruccion.html">Mi perfil</a></li>
-                <li><a href="login.html" id="cerrarSesion">Cerrar sesión</a></li>
-            </ul>
-        </div>
-    </header>
+    <!-- CABECERA -->
+    <div class="header"></div>
 
     <main>
         <!-- Titulo y descripcion de la pagina -->
@@ -186,37 +164,10 @@
         </form>
     </main>
 
-    <!-- Pie de pagina dividido en cuatro apartados -->
-    <footer class="pie">
-        <div class="pie-columnas">
-            <div>
-                <h3>Funciones</h3>
-                <a href="personajes.html">Personajes</a>
-                <a href="enConstruccion.html">Campañas</a>
-                <a href="enConstruccion.html">Calendario</a>
-            </div>
-            <div>
-                <h3>Ayuda</h3>
-                <a href="enConstruccion.html">Preguntas frecuentes</a>
-                <a href="enConstruccion.html">Contacto</a>
-            </div>
-            <div>
-                <h3>Legal</h3>
-                <a href="enConstruccion.html">Aviso legal</a>
-                <a href="enConstruccion.html">Privacidad</a>
-            </div>
-            <div>
-                <h3>Conecta</h3>
-                <div class="redes">
-                    <a href="https://www.instagram.com/redeadrol/" title="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" title="Discord"><i class="fa-brands fa-discord"></i></a>
-                    <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-                </div>
-            </div>
-        </div>
-        <p class="copy">© 2026 · Proyecto Integrador · Red Dead Rol</p>
-    </footer>
+    <!-- PIE -->
+    <div class="footer"></div>
 
+    <script src="../JAVASCRIPT/componentes.js"></script>
     <script src="../JAVASCRIPT/menu.js"></script>
     <script src="../JAVASCRIPT/crearPersonaje.js"></script>
 </body>
