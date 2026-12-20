@@ -55,7 +55,7 @@ function exigirSesion() {
 }
 
 /**
-* Destruye completamente la sesion y borra la cookie deel navegador
+* Destruye completamente la sesion y borra la cookie del navegador
 * @return
 */
 function cerrarSesion() {
@@ -77,3 +77,39 @@ function cerrarSesion() {
 
     session_destroy();
 }
+
+/* ============================================================
+   DOCUMENTACION DE FUNCIONES
+   ------------------------------------------------------------
+   1) iniciarSesion()
+      Arranca la sesion de PHP solo si no estaba ya iniciada
+      (evita avisos de sesion duplicada). Configura la cookie
+      PHPSESSID con: lifetime 0 (muere al cerrar el navegador),
+      path "/" (valida en todo el proyecto, cliente y servidor),
+      httponly true (JavaScript no puede leer la cookie) y
+      samesite "Lax" (proteccion basica frente a CSRF).
+
+   2) guardarUsuarioEnSesion($usuario)
+      Guarda en $_SESSION los datos publicos del usuario (id,
+      nombre, email, imagen); nunca la contrasena. Antes
+      regenera el ID de sesion con session_regenerate_id(true)
+      para que cada login use un ID nuevo y no se reutilicen
+      IDs antiguos (evita ataques de fijacion de sesion).
+
+   3) obtenerUsuarioSesion()
+      Devuelve el usuario autenticado guardado en $_SESSION, o
+      null si no hay sesion o nadie ha iniciado sesion. Solo
+      consulta: no corta la ejecucion.
+
+   4) exigirSesion()
+      Protege endpoints privados. Llama a obtenerUsuarioSesion()
+      y, si no hay usuario, responde con un 401 en JSON y corta
+      la ejecucion. Si la sesion es valida, devuelve los datos
+      del usuario para que el endpoint los use.
+
+   5) cerrarSesion()
+      Cierra la sesion por completo: vacia $_SESSION, borra la
+      cookie PHPSESSID del navegador (setcookie con tiempo en
+      el pasado) y destruye la sesion en el servidor con
+      session_destroy(). Es la funcion que usa "logout.php".
+   ============================================================ */

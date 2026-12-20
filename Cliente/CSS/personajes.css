@@ -1,0 +1,316 @@
+/* ESTILO GENERAL */
+body {
+    margin: 0;
+    font-family: 'Lora', serif;
+    background-color: #EADBB8;
+    color: #2E1D13;
+    line-height: 1.6;
+}
+
+h1 {
+    font-family: 'Rye', serif;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+/* CABECERA */
+.cabecera, .menu, .usuario {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.cabecera {
+    padding: 12px 5%;
+    background-color: #2E1D13;
+    border-bottom: 3px solid #8E1B12;
+}
+.logo {
+    width: 50px;
+    height: 50px;
+}
+.menu a, .usuario a {
+    color: #EADBB8;
+    text-decoration: none;
+    font-size: 14px;
+}
+.menu a {
+    font-family: 'Cinzel', serif;
+}
+.menu a:hover, .menu a[href="personajes.html"], .desplegable a:hover {
+    color: #C9A24A;
+}
+.usuario {
+    margin-left: auto;
+    position: relative;
+}
+.boton-usuario {
+    background: none;
+    border: none;
+    color: #EADBB8;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+.desplegable {
+    position: absolute;
+    right: 0;
+    top: 35px;
+    width: 160px;
+    background-color: #3F281A;
+    border: 1px solid #C9A24A;
+    border-radius: 4px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.desplegable a {
+    display: block;
+    padding: 8px 16px;
+}
+.oculto, .boton-menu {
+    display: none;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.titulo h1 {
+    margin: 0;
+}
+
+/* TARJETAS DE LOS PERSONAJES */
+.listaPersonajes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.tarjeta {
+    display: flex;
+    align-items: stretch;
+    gap: 15px;
+    background-color: #D5C198;
+    border: 2px solid #2E1D13;
+    border-radius: 6px;
+    padding: 15px;
+}
+.tarjeta.oculto {
+    display: none;
+}
+.retrato {
+    width: 25%;
+    min-height: 160px;
+    flex-shrink: 0;
+    background-color: #3F281A;
+    color: #EADBB8;
+    border: 2px solid #2E1D13;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    background-size: cover;
+    background-position: center;
+    margin-top: 5px;
+}
+.datos {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
+    display: flex;
+    flex-direction: column;
+}
+.datos h2 {
+    margin-bottom: 5px;
+}
+.datos p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+.arquetipo {
+    display: inline-block;
+    background-color: #af9f79;
+    color: #2E1D13;
+    border-radius: 4px;
+    padding: 2px 8px;
+}
+.nombreArquetipo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.nombreArquetipo h2 {
+    margin: 0;
+}
+.nombreArquetipo .arquetipo {
+    margin: 0;
+}
+
+/* BOTONES */
+.boton, .paginacion button {
+    display: inline-block;
+    background-color: #8E1B12;
+    color: #EADBB8;
+    border-radius: 4px;
+    border: none;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    padding: 8px 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.datos .boton {
+    margin-top: 8px;
+}
+.boton:hover, .paginacion button:hover, .paginacion button.activo {
+    background-color: #C9A24A;
+    color: #2E1D13;
+    border-color: #2E1D13;
+}
+
+/* Botones de cada personaje */
+.botonesPersonaje {
+    display: flex;
+    gap: 5px;
+    margin-top: auto;
+}
+.botonesPersonaje .boton {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 10px;
+    padding: 6px 5px;
+    margin: 0;
+    background-color: #2E1D13;
+}
+.botonesPersonaje .borrar {
+    background-color: #8E1B12;
+}
+.botonesPersonaje .boton:hover {
+    background-color: #C9A24A;
+    color: #2E1D13;
+    border-color: #2E1D13;
+}
+
+/* PAGINACION */
+.paginacion, #paginas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.paginacion {
+    margin-top: 25px;
+}
+.paginacion button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+.paginacion.oculto, #mensaje:empty {
+    display: none;
+}
+
+/* PIE DE PAGINA */
+.pie {
+    background-color: #2E1D13;
+    color: #EADBB8;
+    border-top: 4px solid #8E1B12;
+    padding: 45px 5% 25px;
+}
+.pie-columnas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.pie h3 {
+    color: #C9A24A;
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+.pie-columnas a {
+    display: block;
+    color: #EADBB8;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.pie-columnas a:hover {
+    color: #C9A24A;
+}
+.redes {
+    display: flex;
+    gap: 8px;
+}
+.redes a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #C9A24A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+.redes a:hover {
+    background-color: #8E1B12;
+    color: #EADBB8;
+}
+.copy {
+    margin: 30px 0 0;
+    padding-top: 15px;
+    border-top: 1px solid #C9A24A;
+    font-size: 13px;
+}
+
+/* ADAPTACION PARA PANTALLAS PEQUEÑAS */
+@media (max-width: 1000px) {
+    .listaPersonajes {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ADAPTACION PARA MOVILES */
+@media (max-width: 768px) {
+    .cabecera { flex-wrap: wrap; }
+    .boton-menu {
+        display: block;
+        background: none;
+        border: none;
+        color: #EADBB8;
+        font-size: 26px;
+        cursor: pointer;
+    }
+    .menu {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .menu.abierto { display: flex; }
+    .titulo { flex-wrap: wrap; }
+    .retrato { width: 25%; }
+}

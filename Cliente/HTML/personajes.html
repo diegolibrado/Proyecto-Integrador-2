@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes | Red Dead Rol</title>
+    <link rel="shortcut icon" href="../img/Logotipo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/personajes.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <div class="header"></div>
+
+    <main>
+        <!-- Titulo y boton para crear un personaje -->
+        <div class="titulo">
+            <h1>Personajes</h1>
+            <a href="crearPersonaje.html" class="boton">+ Crear personaje</a>
+        </div>
+
+        <!-- Aqui se mostraran las tarjetas de los personajes -->
+        <div id="listaPersonajes" class="listaPersonajes">
+
+            <!-- Primer personaje -->
+            <article class="tarjeta">
+                <div class="retrato"><i class="fa-solid fa-user"></i></div>
+                <div class="datos">
+                    <div class="nombreArquetipo">
+                        <h2></h2>
+                        <p class="arquetipo"></p>
+                    </div>
+                    <p class="campana"></p>
+                    <p class="nivel"></p>
+
+                    <div class="botonesPersonaje">
+                        <a href="enConstruccion.html" class="boton">Ver ficha</a>
+                        <a href="editarPersonaje.html" class="boton editar">Editar personaje</a>
+                        <a href="borrarPersonaje.html" class="boton borrar">Borrar personaje</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Segundo personaje -->
+            <article class="tarjeta">
+                <div class="retrato"><i class="fa-solid fa-user"></i></div>
+                <div class="datos">
+                    <div class="nombreArquetipo">
+                        <h2></h2>
+                        <p class="arquetipo"></p>
+                    </div>
+                    <p class="campana"></p>
+                    <p class="nivel"></p>
+
+                    <div class="botonesPersonaje">
+                        <a href="enConstruccion.html" class="boton">Ver ficha</a>
+                        <a href="editarPersonaje.html" class="boton editar">Editar personaje</a>
+                        <a href="borrarPersonaje.html" class="boton borrar">Borrar personaje</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Tercer personaje -->
+            <article class="tarjeta">
+                <div class="retrato"><i class="fa-solid fa-user"></i></div>
+                <div class="datos">
+                    <div class="nombreArquetipo">
+                        <h2></h2>
+                        <p class="arquetipo"></p>
+                    </div>
+                    <p class="campana"></p>
+                    <p class="nivel"></p>
+
+                    <div class="botonesPersonaje">
+                        <a href="enConstruccion.html" class="boton">Ver ficha</a>
+                        <a href="editarPersonaje.html" class="boton editar">Editar personaje</a>
+                        <a href="borrarPersonaje.html" class="boton borrar">Borrar personaje</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Cuarto personaje -->
+            <article class="tarjeta">
+                <div class="retrato"><i class="fa-solid fa-user"></i></div>
+                <div class="datos">
+                    <div class="nombreArquetipo">
+                        <h2></h2>
+                        <p class="arquetipo"></p>
+                    </div>
+                    <p class="campana"></p>
+                    <p class="nivel"></p>
+
+                    <div class="botonesPersonaje">
+                        <a href="enConstruccion.html" class="boton">Ver ficha</a>
+                        <a href="editarPersonaje.html" class="boton editar">Editar personaje</a>
+                        <a href="borrarPersonaje.html" class="boton borrar">Borrar personaje</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Quinto personaje -->
+            <article class="tarjeta">
+                <div class="retrato"><i class="fa-solid fa-user"></i></div>
+                <div class="datos">
+                    <div class="nombreArquetipo">
+                        <h2></h2>
+                        <p class="arquetipo"></p>
+                    </div>
+                    <p class="campana"></p>
+                    <p class="nivel"></p>
+
+                    <div class="botonesPersonaje">
+                        <a href="enConstruccion.html" class="boton">Ver ficha</a>
+                        <a href="editarPersonaje.html" class="boton editar">Editar personaje</a>
+                        <a href="borrarPersonaje.html" class="boton borrar">Borrar personaje</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Sexto personaje -->
+            <article class="tarjeta">
+                <div class="retrato"><i class="fa-solid fa-user"></i></div>
+                <div class="datos">
+                    <div class="nombreArquetipo">
+                        <h2></h2>
+                        <p class="arquetipo"></p>
+                    </div>
+                    <p class="campana"></p>
+                    <p class="nivel"></p>
+
+                    <div class="botonesPersonaje">
+                        <a href="enConstruccion.html" class="boton">Ver ficha</a>
+                        <a href="editarPersonaje.html" class="boton editar">Editar personaje</a>
+                        <a href="borrarPersonaje.html" class="boton borrar">Borrar personaje</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="mensaje"></p>
+
+        <!-- Botones para cambiar de pagina -->
+        <div class="paginacion" id="paginacion">
+            <button type="button" id="anterior">Anterior</button>
+            <div id="paginas"></div>
+            <button type="button" id="siguiente">Siguiente</button>
+        </div>
+    </main>
+
+    <!-- PIE -->
+    <div class="footer"></div>
+
+    <script src="../JAVASCRIPT/componentes.js"></script>
+    <script src="../JAVASCRIPT/menu.js"></script>
+    <script src="../JAVASCRIPT/personajes.js"></script>
+</body>
+</html>

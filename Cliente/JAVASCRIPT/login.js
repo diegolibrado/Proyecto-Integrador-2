@@ -31,7 +31,7 @@ function restaurarBoton() {
     botonEntrar.textContent = "Entrar";
 }
 
-// Limpiamos el aviso en cuanto el ususario vuelve a escribir
+// Limpiamos el aviso en cuanto el usuario vuelve a escribir
 inputUsuario.addEventListener("input", function () {
     mostrarMensaje("");
 });
@@ -50,7 +50,7 @@ formulario.addEventListener("submit", function (evento) {
 
     // Validacion en la parte CLIENTE
     if (usuario === "" || password === "") {
-        mostrarMensaje("Rellena el usuario o la contraseña", "error");
+        mostrarMensaje("Rellena el usuario y la contraseña", "error");
         return;
     }
 
@@ -60,9 +60,6 @@ formulario.addEventListener("submit", function (evento) {
         password: password
     };
     const jsonEnvio = JSON.stringify(datosLogin);
-
-    // Alert con el JSON
-    alert(jsonEnvio);
 
     // Bloqueamos el boton mientras esperamos a que el servidor responda
     botonEntrar.disabled = true;
@@ -86,11 +83,9 @@ formulario.addEventListener("submit", function (evento) {
             respuestaHttpOk = respuesta.ok;
             return respuesta.json();
         })
-        // Tenemos el objeto JSOn devuelto por PHP (Comprueba si el login es valido, guarda el usuario en sessionStorage
-        // y redirige a dashboard.html)
+        // Tenemos el objeto JSON devuelto por PHP (Comprueba si el login es valido, guarda el usuario en sessionStorage
+        // y redirige a inicioUsuario.html)
         .then(function (datosServidor) {
-            // Alert para ver el JSON de respuesta de la BBDD
-            alert(JSON.stringify(datosServidor));
 
             if (!respuestaHttpOk || !datosServidor.ok) {
                 mostrarMensaje(datosServidor.mensaje || "Usuario o contraseña incorrectos.", "error");

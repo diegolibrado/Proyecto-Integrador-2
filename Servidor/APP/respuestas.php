@@ -20,7 +20,7 @@ function exigirMetodo($metodoEsperado) {
     if ($_SERVER["REQUEST_METHOD"] !== strtoupper($metodoEsperado)) {
         enviarJson([
             "ok" => false,
-            "mensaje" => "Método HTTP no permitido, Se esperaba " . strtoupper($metodoEsperado) . "."
+            "mensaje" => "Método HTTP no permitido. Se esperaba " . strtoupper($metodoEsperado) . "."
         ], 405);
     }
 }
@@ -42,3 +42,26 @@ function leerJsonEntrada() {
 
     return $datos;
 }
+
+/* ============================================================
+   DOCUMENTACION DE FUNCIONES
+   ------------------------------------------------------------
+   1) enviarJson($datos, $codigoHttp = 200)
+      Envia al cliente una respuesta en formato JSON con su
+      codigo HTTP (200 si no se indica otro) y detiene la
+      ejecucion con exit(). Es la unica puerta de salida de la
+      API: todas las respuestas, de exito o de error, salen
+      por aqui.
+
+   2) exigirMetodo($metodoEsperado)
+      Comprueba que la peticion use el metodo HTTP indicado
+      (GET, POST...). Si no coincide, responde con un 405 en
+      JSON y corta la ejecucion. Evita que se invoque un
+      endpoint con un metodo no permitido.
+
+   3) leerJsonEntrada()
+      Lee el cuerpo crudo de la peticion (php://input), lo
+      decodifica de JSON a array asociativo de PHP y lo
+      devuelve. Si el JSON es invalido, responde con un 400 en
+      JSON y corta la ejecucion.
+   ============================================================ */
