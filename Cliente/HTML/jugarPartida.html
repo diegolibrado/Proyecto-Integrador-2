@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jugar partida | Red Dead Rol</title>
+    <link rel="shortcut icon" href="../img/Logotipo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/jugarPartida.css">
+</head>
+<body>
+
+    <!-- CABECERA (la crea componentes.js) -->
+    <div class="header"></div>
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <p class="migas"><a href="inicioUsuario.html">Inicio</a> / Jugar partida</p>
+        <h1>Jugar partida</h1>
+
+        <form id="formularioJugar" novalidate>
+
+            <section class="panel">
+                <h2>Elige la partida</h2>
+
+                <div class="campo">
+                    <label for="partida">Partida</label>
+                    <select id="partida">
+                        <option value="">Selecciona una partida</option>
+                        <!-- Las demas opciones las pone jugarPartida.js -->
+                    </select>
+                    <p class="error" id="errorPartida"></p>
+                </div>
+
+                <!-- Datos de la partida elegida (los rellena jugarPartida.js) -->
+                <div class="ficha oculto" id="ficha">
+                    <p><strong>Campaña:</strong> <span id="fichaCampana"></span></p>
+                    <p><strong>Sesión:</strong> <span id="fichaSesion"></span></p>
+                    <p><strong>Fecha:</strong> <span id="fichaFecha"></span></p>
+                    <p><strong>Hora:</strong> <span id="fichaHora"></span></p>
+                    <p><strong>Lugar:</strong> <span id="fichaLugar"></span></p>
+                    <p><strong>De qué va:</strong> <span id="fichaDescripcion"></span></p>
+                </div>
+
+                <div class="campo">
+                    <label class="casilla">
+                        <input type="checkbox" id="confirmar">
+                        Confirmo que estaré a la hora de la partida
+                    </label>
+                    <p class="error" id="errorConfirmar"></p>
+                </div>
+            </section>
+
+            <div class="botones">
+                <a href="inicioUsuario.html" class="boton">Cancelar</a>
+                <button type="submit" class="boton boton-rojo">Unirme a la partida</button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- PIE (lo crea componentes.js) -->
+    <div class="footer"></div>
+
+    <script src="../JAVASCRIPT/componentes.js"></script>
+    <script src="../JAVASCRIPT/menu.js"></script>
+    <script src="../JAVASCRIPT/jugarPartida.js"></script>
+</body>
+</html>
