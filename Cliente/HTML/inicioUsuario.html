@@ -1,78 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio | Red Dead Rol</title>
-    <link rel="shortcut icon" href="../img/Logotipo.png">
+    <title>Inicio | RPG Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&family=Rye&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../CSS/inicioUsuario.css">
+    <link rel="icon" type="image/png" href="../img/Logotipo.png">
 </head>
+
 <body>
 
     <!-- CABECERA -->
     <div class="header"></div>
 
     <!-- CONTENIDO -->
-    <main class="contenido">
+    <main class="seccion-clara contenido-principal">
+        <div class="contenedor">
 
-        <div class="saludo">
-            <h1>Hola, <span id="nombreSaludo">Usuario</span></h1>
-            <div class="acciones">
-                <a href="enConstruccion.html" class="boton">Unirme con código</a>
-                <a href="crearPersonaje.html" class="boton">+ Crear personaje</a>
-                <a href="enConstruccion.html" class="boton">+ Crear partida</a>
-                <a href="enConstruccion.html" class="boton boton-rojo">+ Crear campaña</a>
-            </div>
-        </div>
-
-        <div class="columnas">
-
-            <!-- Columna izquierda -->
-            <div class="columna">
-                <section class="panel">
-                    <div class="panel-titulo">
-                        <h2>Próximas partidas</h2>
-                        <a href="enConstruccion.html">Ver calendario</a>
-                    </div>
-                    <p class="vacio">No tienes próximas partidas.</p>
-                </section>
-
-                <section class="panel">
-                    <div class="panel-titulo">
-                        <h2>Mis campañas</h2>
-                        <a href="enConstruccion.html">Ver todas</a>
-                    </div>
-                    <p class="vacio">Aún no participas en ninguna campaña.</p>
-                </section>
+            <!-- SALUDO Y ACCIONES -->
+            <div class="saludo">
+                <h1>Hola, <span id="nombreSaludo">Usuario</span></h1>
+                <div class="botones-acciones">
+                    <a href="en_construccion.html" class="btn-oeste btn-oscuro">Unirme con código</a>
+                    <a href="crearPersonaje.html" class="btn-oeste btn-oscuro">+ Crear personaje</a>
+                    <a href="en_construccion.html" class="btn-oeste btn-oscuro">+ Crear partida</a>
+                    <a href="en_construccion.html" class="btn-oeste btn-registro">+ Crear campaña</a>
+                </div>
             </div>
 
-            <!-- Columna derecha -->
-            <div class="columna">
-                <section class="panel">
-                    <div class="panel-titulo">
-                        <h2>Tablón de anuncios</h2>
-                    </div>
-                    <p class="vacio">No hay anuncios en el tablón.</p>
-                </section>
+            <!-- REJILLA PRINCIPAL -->
+            <div class="rejilla-panel">
 
-                <section class="panel">
-                    <div class="panel-titulo">
-                        <h2>Notificaciones</h2>
-                    </div>
-                    <p class="vacio">No tienes notificaciones pendientes.</p>
-                </section>
+                <!-- Columna izquierda -->
+                <div class="columna-panel">
+                    <section class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <h3>Próximas partidas</h3>
+                            <a href="en_construccion.html" class="enlace-oeste">Ver calendario</a>
+                        </div>
+                        <p class="caja-vacia">No tienes próximas partidas.</p>
+                    </section>
 
-                <section class="panel">
-                    <div class="panel-titulo">
-                        <h2>Mis personajes</h2>
-                        <a href="personajes.html">Ver todos</a>
-                    </div>
-                    <p class="vacio">Aún no has creado ningún personaje.</p>
-                </section>
+                    <section class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <h3>Mis campañas</h3>
+                            <a href="en_construccion.html" class="enlace-oeste">Ver todas</a>
+                        </div>
+                        <p class="caja-vacia">Aún no participas en ninguna campaña.</p>
+                    </section>
+                </div>
+
+                <!-- Columna derecha -->
+                <div class="columna-panel">
+                    <section class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <h3>Tablón de anuncios</h3>
+                        </div>
+                        <p class="caja-vacia">No hay anuncios en el tablón.</p>
+                    </section>
+
+                    <section class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <h3>Notificaciones</h3>
+                        </div>
+                        <p class="caja-vacia">No tienes notificaciones pendientes.</p>
+                    </section>
+
+                    <section class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <h3>Mis personajes</h3>
+                            <a href="personajes.html" class="enlace-oeste">Ver todos</a>
+                        </div>
+                        <p class="caja-vacia">Aún no has creado ningún personaje.</p>
+                    </section>
+                </div>
+
             </div>
-
         </div>
     </main>
 
@@ -83,4 +91,5 @@
     <script src="../JAVASCRIPT/inicioUsuario.js"></script>
     <script src="../JAVASCRIPT/componentes.js"></script>
 </body>
+
 </html>
