@@ -1,12 +1,3 @@
-:root {
-    --pergamino: #EADBB8;
-    --arena: #D5C198;
-    --marron: #2E1D13;
-    --marron-medio: #3F281A;
-    --rojo: #8E1B12;
-    --dorado: #C9A24A;
-}
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -40,7 +31,7 @@ body {
     border-bottom: 3px solid #8E1B12;
 }
 
-.cabecera-izq, .cabecera-der, .menu {
+.cabecera-izq, .botones-cabecera, .menu {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -87,21 +78,25 @@ body {
     color: #EADBB8;
     border: 2px solid #C9A24A;
     border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-login {
+    background-color: #2E1D13;
+    border-color: #2E1D13;
 }
 
 .btn-login:hover {
-    background-color: #2E1D13;
-    color: #C9A24A;
-    border-color: #C9A24A;
-}
-
-/* Hover para Registrarse / Crear cuenta (cambia a dorado con texto y borde marrón oscuro) */
-.btn-registro:hover {
     background-color: #C9A24A;
     color: #2E1D13;
     border-color: #2E1D13;
 }
-/* SECCIONES (Alternando dos tonos cálidos de pergamino/marrón claro) */
+
+.btn-registro:hover {
+    background-color: #c42323;
+}
+
+/* SECCIONES */
 .seccion-clara {
     padding: 60px 0;
     background-color: #EADBB8;
@@ -226,7 +221,7 @@ h3 {
     display: block;
 }
 
-/* ROLES (Dos formas de jugar - cajas iguales y emblemas) */
+/* ROLES */
 #roles .rejilla-2 {
     align-items: stretch;
 }
@@ -257,10 +252,11 @@ h3 {
     display: block;
 }
 
+/* PIE */
 .pie {
-    background-color: var(--marron);
-    color: var(--pergamino);
-    border-top: 4px solid var(--rojo);
+    background-color: #2E1D13;
+    color: #EADBB8;
+    border-top: 4px solid #8E1B12;
     padding: 45px 5% 25px;
 }
 
@@ -272,24 +268,23 @@ h3 {
 }
 
 .pie h3 {
-    color: var(--dorado);
+    color: #C9A24A;
     font-size: 16px;
     margin-bottom: 12px;
 }
 
 .pie-columnas a {
     display: block;
-    color: var(--pergamino);
+    color: #EADBB8;
     font-size: 14px;
     margin-bottom: 6px;
     text-decoration: none;
 }
 
 .pie-columnas a:hover {
-    color: var(--dorado);
+    color: #C9A24A;
 }
 
-/* Iconos de redes sociales (círculos con borde dorado) */
 .redes {
     display: flex;
     gap: 8px;
@@ -299,7 +294,7 @@ h3 {
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    border: 1px solid var(--dorado);
+    border: 1px solid #C9A24A;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -307,22 +302,24 @@ h3 {
 }
 
 .redes a:hover {
-    background-color: var(--rojo);
-    color: var(--pergamino);
+    background-color: #8E1B12;
+    color: #EADBB8;
 }
 
 .copy {
     margin-top: 30px;
     padding-top: 15px;
-    border-top: 1px solid var(--dorado);
+    border-top: 1px solid #C9A24A;
     font-size: 13px;
 }
+
 /* MÓVIL */
 @media (max-width: 768px) {
     .cabecera {
         flex-direction: column;
         gap: 15px;
     }
+
     .rejilla-hero, .rejilla-2, .rejilla-4 {
         grid-template-columns: 1fr;
     }

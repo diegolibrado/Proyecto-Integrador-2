@@ -18,7 +18,7 @@
     <!-- CABECERA -->
     <header class="cabecera">
         <div class="cabecera-izq">
-            <a href="index.html" class="logo">
+            <a href="home.html" class="logo">
                 <img src="../img/Logotipo.png" alt="Logo del proyecto">
             </a>
             <nav class="menu">
@@ -28,8 +28,8 @@
             </nav>
         </div>
         <div class="botones-cabecera">
-            <a href="login.html" class="btn-oeste btn-login">Inicia sesión</a>
-            <a href="login.html?modo=registro" class="btn-oeste btn-registro">Regístrate</a>
+            <a href="login.html" id="btn-header-login" class="btn-oeste btn-login">Inicia sesión</a>
+            <a href="login.html?modo=registro" id="btn-header-registro" class="btn-oeste btn-registro">Regístrate</a>
         </div>
     </header>
 
@@ -39,11 +39,10 @@
             <div class="contenedor rejilla-hero">
                 <div>
                     <h1>Organiza tus campañas de rol del Viejo Oeste</h1>
-                    <p>Gestiona tus partidas, controla las fichas de tu banda y dirige cada duelo desde un único tablón
-                        ambientado en la frontera.</p>
+                    <p>Gestiona tus partidas, controla las fichas de tu banda y dirige cada duelo desde un único tablón ambientado en la frontera.</p>
                     <div class="botones-hero">
                         <a href="login.html" id="btn-cta-login" class="btn-oeste btn-login">Inicia sesión</a>
-                        <a href="login.html?modo=registro" class="btn-oeste btn-registro">Crea tu cuenta</a>
+                        <a href="login.html?modo=registro" id="btn-cta-registro" class="btn-oeste btn-registro">Crea tu cuenta</a>
                     </div>
                 </div>
                 <div class="caja-imagen-hero">
@@ -137,8 +136,7 @@
                             <img src="../img/Logo_Game_Master.png" alt="Sheriff Game Master">
                         </div>
                         <h3>Sheriff (Game Master)</h3>
-                        <p>Crea el mundo, gestiona los NPCs, controla las sesiones y guía a los forajidos por la
-                            aventura.</p>
+                        <p>Crea el mundo, gestiona los NPCs, controla las sesiones y guía a los forajidos por la aventura.</p>
                     </div>
 
                     <div class="tarjeta-rol">
@@ -146,22 +144,22 @@
                             <img src="../img/Logo_Sheriff.png" alt="Jugador">
                         </div>
                         <h3>Jugador</h3>
-                        <p>Crea tu personaje, gestiona tu equipo, tira dados y escribe tu propia leyenda en el Oeste.
-                        </p>
+                        <p>Crea tu personaje, gestiona tu equipo, tira dados y escribe tu propia leyenda en el Oeste.</p>
                     </div>
                 </div>
             </div>
         </section>
+
         <!-- CTA FINAL -->
         <section class="seccion-clara centro">
-            <a href="en_construccion.html" class="btn-oeste">Empieza tu campaña</a>
+            <a href="login.html" id="btn-cta-final" class="btn-oeste btn-login">Empieza tu Campaña</a>
         </section>
     </main>
 
     <!-- PIE -->
     <div class="footer"></div>
 
-    <script src="../JAVASCRIPT/landing.js"></script>
+    <script src="../JAVASCRIPT/home.js"></script>
     <script src="../JAVASCRIPT/componentes.js"></script>
 </body>
 
